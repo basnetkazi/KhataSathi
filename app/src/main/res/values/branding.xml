@@ -1,0 +1,9 @@
+<resources>
+    <color name="launcher_background">#0B746B</color>
+    <item name="ic_launcher" type="mipmap">@drawable/ic_brand</item>
+    <string name="app_name">KhataSathi</string>
+    <string name="app_tagline">YOUR BOOK KEEPING COMPANION</string>
+    <string name="app_logo_description">KhataSathi logo</string>
+    <string name="developer_credit">Developed by Arun Basnet</string>
+    <string name="copyright_notice">&#169; 2026 Arun Basnet. All rights reserved.</string>
+</resources>

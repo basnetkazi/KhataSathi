@@ -1,0 +1,12 @@
+<resources>
+    <style name="LaunchTheme" parent="AppTheme">
+        <item name="android:windowSplashScreenBackground">@color/light_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_brand_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#0B746B</item>
+    </style>
+    <style name="DarkLaunchTheme" parent="DarkAppTheme">
+        <item name="android:windowSplashScreenBackground">#111C20</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_brand_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#0B746B</item>
+    </style>
+</resources>
